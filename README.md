@@ -28,10 +28,10 @@ A selection of projects, applications, and products I've contributed to.
 | PROJECT | DESCRIPTION |
 |---|---|
 | **01 / SUGAM** | Full-stack e-commerce platform with product management, authentication, and shopping functionality. |
-| **02 / MARTIAN MAP** | Mars exploration and mission-planning project developed during NASA Space Apps Challenge. |
-| **03 / RAXX** | AI-powered learning platform built around Retrieval-Augmented Generation. |
-| **04 / ZAPLO** | Hyperlocal commerce platform connecting buyers, sellers, and delivery partners. |
-| **05 / JURISENSE AI** | AI-powered legal technology project. |
+| **02 / CAMPUSCONNECT** | ERP-style campus management application developed during my Java Full-Stack internship. |
+| **03 / MARTIAN MAP** | Mars exploration project developed during NASA Space Apps Challenge. |
+| **04 / NETFLIX CLONE** | Netflix-inspired landing page built to practice frontend development and UI design. |
+| **05 / RAXX** | AI-powered learning platform built around Retrieval-Augmented Generation. |
 
 ---
 
