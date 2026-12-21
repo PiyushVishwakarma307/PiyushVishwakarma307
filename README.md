@@ -76,11 +76,11 @@ Have an interesting idea, a challenging problem, or an opportunity to collaborat
 
 I'm open to connecting with developers, exploring projects, and discussing software engineering opportunities.
 
-**LinkedIn:** [Connect with me]((https://linkedin.com/in/piyush-vishwakarma307))
+**LinkedIn:** [Connect with me](https://linkedin.com/in/piyush-vishwakarma307)
 
-**Portfolio:** [Visit my portfolio]((https://thepiyushvishwakarma.onrender.com/))
+**Portfolio:** [Visit my portfolio](https://thepiyushvishwakarma.onrender.com/)
 
-**Email:** YOUR_EMAIL
+**Email:** piyushdev307@gmail.com
 
 **GitHub:** [@PiyushVishwakarma307](https://github.com/PiyushVishwakarma307)
 
