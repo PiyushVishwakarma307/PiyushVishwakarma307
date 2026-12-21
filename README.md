@@ -76,9 +76,9 @@ Have an interesting idea, a challenging problem, or an opportunity to collaborat
 
 I'm open to connecting with developers, exploring projects, and discussing software engineering opportunities.
 
-**LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+**LinkedIn:** [Connect with me]((https://linkedin.com/in/piyush-vishwakarma307))
 
-**Portfolio:** [Visit my portfolio](YOUR_PORTFOLIO_URL)
+**Portfolio:** [Visit my portfolio]((https://thepiyushvishwakarma.onrender.com/))
 
 **Email:** YOUR_EMAIL
 
@@ -86,4 +86,4 @@ I'm open to connecting with developers, exploring projects, and discussing softw
 
 ---
 
-**DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.**
+**CODE - CREATIVITY - CHAOS**
